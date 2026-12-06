@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Charlie Janes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Charlie Janes</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="page-intro">
+      <h1>Selected Projects</h1>
+      <p>Filter projects by focus area to review current builds and architecture notes.</p>
+    </section>
+
+    <section class="filter-bar" aria-label="Project Category Filters">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="homelab" aria-pressed="false">Homelab &amp; Linux</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; Tools</button>
+    </section>
+
+    <section class="grid" aria-label="Project List">
+      <article class="card" data-category="homelab">
+        <h2>CloudVault Personal Cloud</h2>
+        <p>
+          Self-hosted Nextcloud deployment on a Raspberry Pi 5 backed by dedicated external storage and accessed securely over Tailscale.
+        </p>
+      </article>
+
+      <article class="card" data-category="homelab">
+        <h2>10-Inch Homelab Rack</h2>
+        <p>
+          Compact homelab rack combining an Arch Linux mini PC node, Raspberry Pi services, and structured storage expansion.
+        </p>
+      </article>
+
+      <article class="card" data-category="web">
+        <h2>Interactive DOM &amp; Form Labs</h2>
+        <p>
+          Vanilla JavaScript projects demonstrating real-time DOM updates, accessible form validation, and external API data fetching.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Charlie Janes. Capstone Portfolio Draft.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
